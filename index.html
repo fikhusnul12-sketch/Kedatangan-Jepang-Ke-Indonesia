@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kedatangan Jepang ke Indonesia</title>
+<meta name="description" content="Media pembelajaran Sejarah Kelas X: proses masuknya Jepang ke Indonesia, dari Pearl Harbor sampai Kapitulasi Kalijati, lengkap dengan peta interaktif, video, tokoh, dan kuis.">
+<meta name="theme-color" content="#16202A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2316202A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%23C8102E'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=Big+Shoulders+Display:wght@700;800;900&family=Noto+Serif+JP:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a class="brand" href="#beranda"><span class="sun" aria-hidden="true"></span>Kedatangan Jepang</a>
+  <span class="where" id="where">Sejarah Indonesia, Kelas X</span>
+  <button class="menu-btn" id="menuBtn" aria-controls="drawer" aria-expanded="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Daftar isi
+  </button>
+  <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+</header>
+
+<div class="drawer" id="drawer" aria-hidden="true">
+  <div class="scrim" data-close></div>
+  <nav aria-label="Daftar isi">
+    <button class="close" data-close aria-label="Tutup daftar isi">×</button>
+    <h2>Daftar isi</h2>
+    <ul class="toc" id="toc">
+      <li><a href="#beranda"><span class="n">◉</span>Beranda & tujuan</a></li>
+      <li><a href="#latar"><span class="n">1</span>Latar belakang kedatangan Jepang</a></li>
+      <li class="sub"><a href="#eropa">Belanda diduduki Jerman</a></li>
+      <li><a href="#invasi"><span class="n">2</span>Invasi Jepang & jatuhnya Hindia Belanda</a></li>
+      <li class="sub"><a href="#pearl">Serangan Pearl Harbor</a></li>
+      <li class="sub"><a href="#perang">Hindia Belanda menyatakan perang</a></li>
+      <li class="sub"><a href="#gelombang">Peta gelombang invasi</a></li>
+      <li class="sub"><a href="#abdacom">ABDACOM</a></li>
+      <li class="sub"><a href="#lautjawa">Pertempuran Laut Jawa</a></li>
+      <li class="sub"><a href="#kalijati">Pendaratan di Jawa & Kalijati</a></li>
+      <li><a href="#respons"><span class="n">3</span>Respons bangsa Indonesia</a></li>
+      <li><a href="#tokoh"><span class="n">☰</span>Galeri tokoh</a></li>
+      <li><a href="#linimasa"><span class="n">⟶</span>Linimasa</a></li>
+      <li><a href="#kuis"><span class="n">?</span>Uji pemahaman</a></li>
+      <li><a href="#glosarium"><span class="n">Aa</span>Glosarium</a></li>
+    </ul>
+  </nav>
+</div>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="beranda" aria-label="Pembuka">
+  <div class="hero-map" id="heroMap" aria-hidden="true"></div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-copy">
+    <div class="kanji" lang="ja">昭和十七年 · 1942</div>
+    <h1>Kedatangan Jepang ke Indonesia</h1>
+    <p class="lede">Dari bom pertama di Pearl Harbor sampai tanda tangan menyerah di Kalijati, Hindia Belanda runtuh hanya dalam 91 hari. Telusuri bagaimana itu terjadi, dan bagaimana bangsa Indonesia menyikapinya.</p>
+    <div class="actions">
+      <a class="btn btn-red" href="#latar">Mulai belajar</a>
+      <a class="btn btn-ghost" href="#gelombang">Lihat peta invasi</a>
+    </div>
+    <div class="legend" aria-hidden="true">
+      <span><i style="background:var(--red)"></i>Gerak pasukan Jepang</span>
+      <span><i style="background:var(--land-hb)"></i>Hindia Belanda</span>
+    </div>
+  </div>
+</section>
+
+<main>
+
+<section class="section alt" aria-labelledby="tujuan-h">
+  <div class="inner">
+    <h2 id="tujuan-h" style="font-size:clamp(2rem,5vw,3rem)">Setelah mempelajari halaman ini, kamu dapat</h2>
+    <ol class="goals">
+      <li>Menjelaskan latar belakang kedatangan Jepang ke Indonesia.</li>
+      <li>Menguraikan proses invasi Jepang hingga jatuhnya Hindia Belanda di Kalijati.</li>
+      <li>Menganalisis perbedaan sikap bangsa Indonesia terhadap kedatangan Jepang.</li>
+    </ol>
+    <p>Materi dibagi menjadi tiga sub-bab. Klik nama tokoh yang <button class="tk" data-tokoh="imamura">bergaris titik seperti ini</button> untuk melihat profilnya, klik foto untuk memperbesar, dan gunakan tombol <b>Lanjut</b> pada setiap peta untuk mengikuti peristiwa langkah demi langkah. Di akhir ada kuis untuk menguji pemahamanmu.</p>
+  </div>
+</section>
+
+<!-- ================= 1. LATAR BELAKANG ================= -->
+<section class="section" id="latar" data-title="1. Latar belakang">
+  <div class="inner">
+    <div class="chapter-head">
+      <div class="num">1</div>
+      <div class="kicker">Sub-bab pertama</div>
+      <h2>Latar belakang kedatangan Jepang</h2>
+    </div>
+    <p class="intro">Mengapa sebuah negara kepulauan di utara Pasifik ingin menguasai Nusantara yang jaraknya ribuan kilometer? Jawabannya ada pada ideologi, industri, dan minyak.</p>
+
+    <div class="hakko" id="hakko">
+      <svg viewBox="0 0 200 200" role="img" aria-label="Diagram delapan arah mata angin di bawah satu atap">
+        <g class="rays">
+          <line x1="100" y1="100" x2="100" y2="12"/><line x1="100" y1="100" x2="162" y2="38"/><line x1="100" y1="100" x2="188" y2="100"/><line x1="100" y1="100" x2="162" y2="162"/>
+          <line x1="100" y1="100" x2="100" y2="188"/><line x1="100" y1="100" x2="38" y2="162"/><line x1="100" y1="100" x2="12" y2="100"/><line x1="100" y1="100" x2="38" y2="38"/>
+        </g>
+        <circle cx="100" cy="100" r="34" fill="#C8102E"/>
+        <text x="100" y="111" text-anchor="middle" font-family="Noto Serif JP,serif" font-size="30" font-weight="700" fill="#fff">八紘</text>
+      </svg>
+      <div>
+        <h4>Hakko Ichiu (八紘一宇)</h4>
+        <p>Artinya “delapan arah mata angin di bawah satu atap” kekuasaan Kekaisaran Jepang. Dari sini lahir cita-cita membentuk lingkungan kemakmuran bersama yang dipimpin Jepang dan meliputi sebagian besar dunia. Kelak, Hakko Ichiu dipakai sebagai alat propaganda untuk membenarkan perluasan wilayah.</p>
+        <button class="btn btn-ghost" id="hakkoBtn" style="color:#fff;padding:.5rem 1rem">Tampilkan delapan arah</button>
+      </div>
+    </div>
+
+    <h3>Industri yang lapar bahan mentah</h3>
+    <p>Setelah Perang Dunia I, industri Jepang tumbuh sangat cepat. Pertumbuhan ini melahirkan klan-klan pengusaha raksasa yang disebut <b>zaibatsu</b>:</p>
+    <div class="chips"><span class="chip">Mitsubishi</span><span class="chip">Sumitomo</span><span class="chip">Mitsui</span><span class="chip">Yasuda</span></div>
+    <p>Para zaibatsu mendesak pemerintah agar memperluas pasar bagi hasil industri mereka sekaligus mencari sumber bahan mentah. Keinginan itu sejalan dengan pandangan kalangan militer Jepang yang ingin menginvasi wilayah-wilayah yang kaya secara ekonomi.</p>
+
+    <h3>Mengapa Indonesia menjadi sasaran?</h3>
+    <div class="reasons">
+      <div class="reason"><div class="ic">🛢️</div><b>Minyak bumi</b><p>Tarakan, Balikpapan, dan Palembang memiliki instalasi minyak yang dibutuhkan mesin perang dan industri Jepang.</p></div>
+      <div class="reason"><div class="ic">🌳</div><b>Karet & hasil bumi</b><p>Kekayaan alam berupa bahan tambang dan hasil perkebunan yang melimpah.</p></div>
+      <div class="reason"><div class="ic">🧭</div><b>Letak strategis</b><p>Berada di persimpangan jalur laut Asia–Australia dan Samudra Hindia–Pasifik.</p></div>
+    </div>
+    <figure class="float-r">
+      <img src="assets/img/kilang-minyak.jpg" alt="Kilang minyak terbakar dengan asap hitam tebal, seorang tentara berdiri di depannya" loading="lazy" data-cap="Instalasi minyak menjadi incaran utama Jepang. Belanda berusaha membumihanguskannya agar tidak jatuh utuh ke tangan Jepang.">
+      <figcaption>Kilang minyak yang dibumihanguskan. Minyak adalah alasan utama Jepang bergerak ke selatan.</figcaption>
+    </figure>
+    <p>Indonesia bahkan sudah tercantum dalam <b>ikhtisar kebijakan nasional dasar</b> yang disetujui Kabinet <button class="tk" data-tokoh="konoe">Konoe</button> pada <b>Juli 1940</b>. Ikhtisar itu dijabarkan dalam <b>“Rencana Tentatif bagi Suatu Kebijaksanaan Mengenai Daerah-Daerah Selatan”</b> yang dirumuskan Kementerian Angkatan Darat Jepang pada <b>4 Oktober 1940</b>. Di sana Indonesia disebut sebagai sumber minyak dan karet yang harus dikuasai dengan cara menduduki wilayahnya.</p>
+
+    <h3>Embargo minyak: pemicu langsung</h3>
+    <p>Memasuki 1940-an, gerak Jepang ke wilayah selatan makin mengkhawatirkan negara-negara Barat. Untuk membendungnya, <b>Amerika Serikat menghentikan ekspor minyak ke Jepang sejak 1 Agustus 1941</b>. Jepang lalu menawarkan kerja sama pasokan minyak kepada pemerintah kolonial Belanda, tetapi tawaran itu <b>ditolak</b>. Tanpa minyak, mesin perang Jepang akan berhenti. Jalan yang dipilih: merebut sumbernya dengan kekuatan senjata.</p>
+    <div class="clear"></div>
+
+    <div class="callout tanya">
+      <h4>Coba pikirkan</h4>
+      <p>Jika Belanda menerima tawaran kerja sama minyak dari Jepang, apakah invasi tetap akan terjadi? Gunakan fakta tentang “Rencana Tentatif” Oktober 1940 untuk mendukung jawabanmu.</p>
+    </div>
+
+    <!-- Eropa -->
+    <h3 id="eropa" data-title="Belanda diduduki Jerman">Sementara itu di Eropa: Belanda diduduki Jerman</h3>
+    <p>Ada satu hal yang membuat Hindia Belanda sangat rapuh: negeri induknya sendiri sudah jatuh. Pada <b>10 Mei 1940</b> Jerman menyerbu Belanda. Pasukan payung diterjunkan di sekitar Den Haag, <b>Rotterdam dibom</b> pada 14 Mei, dan Belanda menyerah pada 15 Mei 1940. <button class="tk" data-tokoh="wilhelmina">Ratu Wilhelmina</button> dan kabinetnya mengungsi ke London. Akibatnya, ketika Jepang datang, Hindia Belanda tidak bisa berharap bantuan dari Belanda.</p>
+  </div>
+
+  <div class="bleed">
+    <div class="map-title"><b>Peta invasi Jerman ke Belanda, Mei 1940</b><span>Seret untuk menggeser, gunakan + dan − untuk memperbesar</span></div>
+    <div class="mapmod" data-map="eropa"></div>
+  </div>
+
+  <div class="inner">
+    <div class="photo-row">
+      <figure><img src="assets/img/payung-jerman-denhaag.jpg" alt="Pasukan payung Jerman turun di atas kota" loading="lazy" data-cap="Para penerjun payung Jerman di atas distrik Bezuidenhout, Den Haag, 10 Mei 1940."><figcaption>Penerjun payung Jerman di atas Den Haag, 10 Mei 1940.</figcaption></figure>
+      <figure><img src="assets/img/rotterdam-terbakar.jpg" alt="Kota Rotterdam diselimuti asap setelah pengeboman" loading="lazy" data-cap="Rotterdam terbakar setelah pengeboman Jerman, Mei 1940."><figcaption>Rotterdam terbakar setelah pengeboman.</figcaption></figure>
+      <figure><img src="assets/img/jerman-amsterdam.jpg" alt="Kendaraan militer Jerman di tengah kerumunan warga Amsterdam" loading="lazy" data-cap="Pasukan Jerman tiba di Lapangan Dam, Amsterdam, Mei 1940."><figcaption>Pasukan Jerman di Lapangan Dam, Amsterdam.</figcaption></figure>
+      <figure><img src="assets/img/pesawat-jerman-delft.jpg" alt="Bangkai pesawat Jerman terbakar" loading="lazy" data-cap="Pesawat Jerman dibakar di dekat Delft setelah operasi lintas udara yang gagal."><figcaption>Pesawat Jerman dibakar di dekat Delft.</figcaption></figure>
+    </div>
+    <div class="media">
+      <video controls preload="none" playsinline poster="assets/poster/invasi-jerman-belanda.jpg"><source src="assets/video/invasi-jerman-belanda.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+      <div class="cap"><span class="tag">Video</span><div><b>De Duitse inval in Nederland (1940)</b>Rekaman arsip invasi Jerman ke Belanda. Perhatikan betapa cepat Belanda jatuh, kurang dari seminggu.</div></div>
+    </div>
+    <div class="grid-2" style="margin-top:1.6rem;align-items:start">
+      <figure><img src="assets/img/poster-propaganda.jpg" alt="Poster propaganda film Nazi tahun 1940" loading="lazy" style="aspect-ratio:auto;object-fit:contain;background:#ddd" data-cap="Poster film propaganda antisemit Nazi ‘De Eeuwige Jood’ (The Eternal Jew), 1940, yang disebarkan di Belanda yang diduduki. Ini contoh bagaimana fasisme menyebarkan kebencian — alasan tokoh seperti Hatta menolak fasisme."><figcaption>Poster film propaganda antisemit Nazi yang disebarkan di Belanda, 1940. Ditampilkan sebagai bukti sejarah tentang wajah fasisme, bukan untuk disetujui isinya.</figcaption></figure>
+      <div class="callout fakta" style="margin:0">
+        <h4>Hubungkan</h4>
+        <p>Jerman, Italia, dan Jepang bersekutu sebagai negara-negara <b>fasis</b> (Poros). Jatuhnya Belanda ke tangan Jerman membuat Hindia Belanda praktis berdiri sendiri. Ingat poster di samping saat kamu membaca pandangan <button class="tk" data-tokoh="hatta">Mohammad Hatta</button> di sub-bab 3: baginya, perang ini adalah perang antara fasisme dan demokrasi.</p>
+      </div>
+    </div>
+    <div class="next-link"><a href="#invasi">Lanjut ke sub-bab 2</a></div>
+  </div>
+</section>
+
+<!-- ================= 2. INVASI ================= -->
+<section class="section alt" id="invasi" data-title="2. Invasi Jepang">
+  <div class="inner">
+    <div class="chapter-head">
+      <div class="num">2</div>
+      <div class="kicker">Sub-bab kedua</div>
+      <h2>Invasi Jepang dan jatuhnya Hindia Belanda</h2>
+    </div>
+    <p class="intro">Untuk menyatukan Asia Timur di bawah kekuasaannya, Jepang lebih dulu harus melumpuhkan armada Amerika Serikat di Pasifik. Setelah itu, jalan ke selatan, ke Hindia Belanda, terbuka lebar.</p>
+
+    <h3 id="pearl" data-title="Serangan Pearl Harbor">Serangan Pearl Harbor, 7 Desember 1941</h3>
+    <p>Rencana serangan ke pangkalan Angkatan Laut AS di Pearl Harbor, Hawaii, disusun oleh <button class="tk" data-tokoh="yamamoto">Laksamana Isoroku Yamamoto</button> pada September 1941. Pada November 1941, <button class="tk" data-tokoh="nagumo">Laksamana Chuichi Nagumo</button> diangkat sebagai panglima operasi. Ikuti perjalanan armadanya pada peta berikut.</p>
+  </div>
+
+  <div class="bleed">
+    <div class="map-title"><b>Peta jalur armada Nagumo ke Pearl Harbor</b><span>Tekan Putar atau Lanjut</span></div>
+    <div class="mapmod" data-map="pasifik"></div>
+  </div>
+
+  <div class="inner">
+    <p>Persiapan itu berlangsung ketika diplomat Jepang masih berunding dengan Amerika Serikat. Duta Besar AS di Tokyo, Joseph Grew, sempat mendengar desas-desus serangan, tetapi peringatannya tidak dihiraukan. Pada 8 November 1941 AS berhasil memecahkan telegram sandi Perdana Menteri <button class="tk" data-tokoh="tojo">Tojo</button> yang memerintahkan agar perundingan selesai paling lambat 23 November 1941. Namun AS memperkirakan Jepang hanya akan menyerang Filipina atau Guam, bukan Pearl Harbor.</p>
+    <p>Hari serangan adalah hari Minggu, hari libur. Di pelabuhan bersandar 96 kapal perang di bawah Laksamana H.E. Kimmel, dan di lapangan terbang Hickam dan Wheeler berderet 390 pesawat. Serangan datang dalam dua gelombang: <b>183 pesawat</b> pada gelombang pertama, lalu <b>170 pesawat pengebom dan tempur</b> satu jam kemudian, disertai tembakan senapan mesin dari udara (<i>strafing</i>). Sekitar pukul 10.00 semuanya berakhir.</p>
+
+    <h4>Kerugian dalam ± 2,5 jam</h4>
+    <div class="versus">
+      <div class="side nl" style="background:#EAF2FA"><span>Amerika Serikat</span><div class="big" style="color:#2F6FA8" data-count="2215">0</div><span>tentara dan warga sipil tewas (AL 2.117, AD 49, sipil 49)</span></div>
+      <div class="side jp"><span>Jepang</span><div class="big" data-count="55">0</div><span>pilot tewas, 29 pesawat dan 6 kapal selam mini hilang</span></div>
+    </div>
+    <div class="counters">
+      <div><b data-count="183">0</b><span>pesawat AS hancur (86 AD, 97 AL)</span></div>
+      <div><b data-count="19">0</b><span>dari 86 kapal tenggelam atau rusak</span></div>
+      <div><b data-count="960">0</b><span>personel AL hilang</span></div>
+      <div><b data-count="353">0</b><span>pesawat Jepang dikerahkan</span></div>
+    </div>
+
+    <div class="callout compare">
+      <h4>Bandingkan sumber</h4>
+      <p>Satu buku menulis gelombang pertama dimulai <b>pukul 07.30</b>, buku lain menulis <b>pukul 07.45</b>. Telegram sandi Yamamoto juga ditulis berbeda-beda; yang tercatat dalam sejarah adalah “Niitaka-yama nobore” (Dakilah Gunung Niitaka). Perbedaan kecil seperti ini wajar dalam penulisan sejarah. Sejarawan membandingkan banyak sumber untuk mendekati fakta.</p>
+    </div>
+
+    <div class="grid-2">
+      <figure><img src="assets/img/pearl-harbor-serangan.jpg" alt="Kapal-kapal perang di Pearl Harbor terbakar dengan asap hitam" loading="lazy" data-cap="Kapal-kapal perang AS terbakar dalam serangan Pearl Harbor, 7 Desember 1941."><figcaption>Kapal perang AS terbakar, 7 Desember 1941.</figcaption></figure>
+      <figure><img src="assets/img/pearl-harbor-ledakan.jpg" alt="Ledakan besar di Pearl Harbor dilihat dari dermaga" loading="lazy" data-cap="Ledakan di Pearl Harbor, Hawaii, 7 Desember 1941."><figcaption>Ledakan di pangkalan Pearl Harbor.</figcaption></figure>
+      <figure><img src="assets/img/pearl-harbor-bom.jpg" alt="Kapal tempur AS terbakar setelah dibom" loading="lazy" data-cap="Kapal tempur AS setelah dibom pesawat Jepang."><figcaption>Kapal tempur AS setelah dibom.</figcaption></figure>
+      <figure><img src="assets/img/bangkai-pesawat-as.jpg" alt="Bangkai pesawat tempur Amerika di lapangan terbang" loading="lazy" data-cap="Bangkai pesawat tempur Amerika di lapangan terbang. 183 pesawat AS hancur di darat."><figcaption>Bangkai pesawat tempur AS di lapangan terbang.</figcaption></figure>
+    </div>
+
+    <div class="media" style="margin-top:1.6rem">
+      <video controls preload="none" playsinline poster="assets/poster/serangan-pearl-harbor.jpg"><source src="assets/video/serangan-pearl-harbor.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+      <div class="cap"><span class="tag">Video</span><div><b>The Attack on Pearl Harbor</b>Rekonstruksi serangan Jepang ke Pearl Harbor.</div></div>
+    </div>
+
+    <p>Serangan tanpa pernyataan perang itu mengejutkan sekaligus membuat marah rakyat Amerika. Presiden <button class="tk" data-tokoh="roosevelt">Franklin D. Roosevelt</button> menyebut 7 Desember 1941 sebagai <i>“a date which will live in infamy”</i> (hari yang akan dikenang sebagai aib) dan Amerika Serikat menyatakan perang terhadap Jepang.</p>
+    <div class="audio">
+      <img src="assets/tokoh/roosevelt.jpg" alt="Franklin D. Roosevelt di depan mikrofon radio">
+      <div>
+        <b>Dengarkan: pidato “Day of Infamy”</b>
+        <p>Rekaman asli pidato Presiden Roosevelt di depan Kongres AS, 8 Desember 1941. Pidato dimulai di menit 1:45; klik baris transkrip untuk melompat ke bagian itu.</p>
+        <audio controls preload="metadata" id="speechAudio" src="assets/audio/pidato-roosevelt.mp3"></audio>
+      </div>
+      <div class="subs" id="subs">
+        <div class="subs-bar">
+          <span>Subtitle</span>
+          <div class="subs-mode" role="group" aria-label="Bahasa subtitle">
+            <button aria-pressed="true" data-m="both">Keduanya</button>
+            <button aria-pressed="false" data-m="id">Indonesia</button>
+            <button aria-pressed="false" data-m="en">English</button>
+          </div>
+        </div>
+        <div class="subs-screen" aria-live="polite">
+          <p class="en" id="subEn">Tekan tombol putar untuk mendengarkan pidato.</p>
+          <p class="id" id="subId">Subtitle akan muncul di sini mengikuti suara.</p>
+        </div>
+        <button class="subs-toggle" id="subsToggle" aria-expanded="false" aria-controls="subsList">Tampilkan transkrip lengkap</button>
+        <ol class="subs-list" id="subsList" hidden></ol>
+      </div>
+    </div>
+
+    <!-- perang -->
+    <h3 id="perang" data-title="Hindia Belanda menyatakan perang">Hindia Belanda ikut menyatakan perang</h3>
+    <figure class="float-r"><img src="assets/tokoh/tjarda.jpg" alt="Potret Gubernur Jenderal Tjarda van Starkenborgh Stachouwer" loading="lazy" data-cap="Gubernur Jenderal Tjarda van Starkenborgh Stachouwer."><figcaption>Gubernur Jenderal Tjarda van Starkenborgh Stachouwer.</figcaption></figure>
+    <p>Dini hari 8 Desember 1941, <button class="tk" data-tokoh="tjarda">Gubernur Jenderal Tjarda van Starkenborgh</button> menerima kabar serangan Pearl Harbor. Pukul 06.30 pagi, melalui radio NIROM, ia mengumumkan:</p>
+    <blockquote><p>“…Kekaisaran Jepang dengan demikian telah memilih dengan sadar jalan kekerasan. Pemerintah Nederland menerima tantangan ini dan mengangkat senjata melawan Kekaisaran Jepang.”</p><footer>Pengumuman Gubernur Jenderal di radio NIROM, 8 Desember 1941</footer></blockquote>
+    <p>Itulah pernyataan perang pertama dari sekutu Amerika Serikat, dan dibuat tanpa berkonsultasi dulu dengan pemerintah Belanda di pengasingan di London (yang baru menyetujuinya malam harinya). Pada 1 Januari 1942 Jepang masih menawarkan perdamaian melalui Swedia, tetapi Belanda tidak mengubah sikap. Jepang pun menyatakan perang terhadap Belanda. Sejak itu Indonesia resmi terseret ke dalam Perang Pasifik.</p>
+    <div class="clear"></div>
+
+    <h4>Adu kekuatan udara</h4>
+    <div class="bars" id="airBars">
+      <div class="bar"><span>Jepang</span><div class="track"><div class="fill jp" data-w="100"></div></div><span class="val">1.500</span></div>
+      <div class="bar"><span>Hindia Belanda</span><div class="track"><div class="fill nl" data-w="8.8"></div></div><span class="val">132</span></div>
+    </div>
+    <p>Jepang memiliki 1.500 pesawat, di antaranya pesawat tempur terkenal “Zeke” (Zero), serta 4.000 penerbang dengan jam terbang di atas 500 jam. Hindia Belanda hanya punya 132 pesawat, termasuk 48 pesawat pemburu dan 10 pesawat pengintai. Masih ada pesawat lain, tetapi tidak ada penerbangnya.</p>
+
+    <!-- gelombang invasi -->
+    <h3 id="gelombang" data-title="Peta gelombang invasi">Gelombang invasi ke Nusantara</h3>
+    <p>Invasi Jepang ke Indonesia selalu diawali <b>serangan udara</b>, lalu disusul <b>pendaratan pasukan</b>. Dua batu pijakannya adalah pangkalan <b>Davao (Filipina)</b> dan kapal-kapal induk di <b>Laut Cina Selatan</b>. Sasaran pertama selalu sama: instalasi minyak. Ikuti urutannya pada peta.</p>
+  </div>
+
+  <div class="bleed">
+    <div class="map-title"><b>Peta invasi Jepang ke Hindia Belanda, Januari–Maret 1942</b><span>9 langkah peristiwa</span></div>
+    <div class="mapmod" data-map="invasi"></div>
+    <div class="maplegend"><span><i style="background:var(--red)"></i>Dikuasai Jepang</span><span><i style="background:#1B3149;box-shadow:0 0 0 2px var(--red)"></i>Pangkalan Jepang</span><span><i style="background:var(--nl)"></i>Belanda/Sekutu</span><span><i style="background:var(--id)"></i>Gerakan rakyat Indonesia</span></div>
+  </div>
+
+  <div class="inner">
+    <h4>Kisah di balik titik-titik peta</h4>
+    <p><b>Tarakan (11 Januari 1942).</b> Saat menyerang, Jepang sengaja tidak menjatuhkan bom di instalasi minyak karena ingin merebutnya utuh. Komandan Belanda meminta gencatan senjata, tetapi perintah itu tidak sampai ke pasukan meriam pantai yang terus menembak dan menenggelamkan dua kapal penyapu ranjau Jepang. Setelah Tarakan jatuh, Jepang membunuh 200 anggota pasukan meriam itu dengan alasan melanggar gencatan senjata.</p>
+    <p><b>Balikpapan (24 Januari 1942).</b> Jepang mengultimatum agar instalasi minyak tidak dibumihanguskan. Komandan Belanda tetap membakar instalasi minyak serta pabrik belerang dan parafin. Sebagai balasan, Jepang membunuh 80 orang Belanda dan memaksa penduduk Indonesia menyaksikannya.</p>
+    <p><b>Kendari.</b> Setelah Kendari dikuasai, hubungan udara Indonesia–Australia terputus dan Makassar terancam.</p>
+
+    <div class="media">
+      <video controls preload="none" playsinline poster="assets/poster/invasi-jepang-filipina.jpg"><source src="assets/video/invasi-jepang-filipina.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+      <div class="cap"><span class="tag">Video</span><div><b>Invasi Jepang ke Filipina</b>Filipina direbut Jepang lebih dulu. Pangkalan Davao di Filipina menjadi titik tolak serangan ke Tarakan dan Manado.</div></div>
+    </div>
+
+    <h4>Palembang: pasukan payung merebut kilang minyak</h4>
+    <p>Sehari setelah Singapura jatuh, pada <b>16 Februari 1942</b> Palembang dikuasai Jepang. Serangan dilakukan dua gelombang: pertama ke instalasi minyak <b>Sungai Gerong dan Plaju</b>, kedua ke lapangan terbang. Jepang menerjunkan pasukan payung dari sekitar 100 pesawat, sebagian adalah pesawat Inggris (Lockheed Hudson) rampasan dari Malaya yang masih bertanda Inggris. Belanda gagal membumihanguskan kilang Plaju. Kekalahan dipercepat karena Komandan Teritorial Letkol L.N.W. Vogelesang meninggalkan pasukannya dan lari ke Jawa.</p>
+    <div class="grid-2">
+      <figure><img src="assets/img/palembang-payung.jpg" alt="Halaman majalah dengan foto pasukan payung Jepang mendarat" loading="lazy" data-cap="Pasukan payung Jepang diterjunkan dalam Pertempuran Palembang, Februari 1942."><figcaption>Pasukan payung Jepang dalam Pertempuran Palembang.</figcaption></figure>
+      <figure><img src="assets/img/kilang-palembang.jpg" alt="Foto udara kompleks kilang minyak Palembang" loading="lazy" data-cap="Kompleks kilang minyak di Palembang, sasaran utama serangan Jepang."><figcaption>Kompleks kilang minyak Palembang.</figcaption></figure>
+      <figure><img src="assets/img/palembang-udara.jpg" alt="Foto udara asap membumbung dari Palembang" loading="lazy" data-cap="Foto udara Palembang dengan asap dari instalasi minyak yang terbakar."><figcaption>Asap dari instalasi minyak Palembang, foto udara.</figcaption></figure>
+      <figure><img src="assets/img/pasukan-payung-jepang.jpg" alt="Pasukan payung Jepang bersiap di lapangan terbang" loading="lazy" data-cap="Pasukan payung Jepang bersiap sebelum diterjunkan."><figcaption>Pasukan payung Jepang bersiap.</figcaption></figure>
+    </div>
+    <div class="media" style="margin-top:1.6rem">
+      <video controls preload="none" playsinline poster="assets/poster/pertempuran-palembang.jpg"><source src="assets/video/pertempuran-palembang.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+      <div class="cap"><span class="tag">Video</span><div><b>Battle of Palembang</b>Rekaman tentang serangan pasukan payung Jepang ke Palembang.</div></div>
+    </div>
+
+    <!-- ABDACOM -->
+    <h3 id="abdacom" data-title="ABDACOM">ABDACOM: komando gabungan yang retak</h3>
+    <p>Untuk menahan Jepang, Sekutu membentuk <b>ABDACOM</b> (<i>American, British, Dutch, Australian Command</i>) pada <b>15 Januari 1942</b>, bermarkas di Bandung (Lembang) sejak 18 Januari.</p>
+    <div class="org">
+      <div class="top" style="max-width:280px;width:100%"><button class="person" data-tokoh="wavell"><img src="assets/tokoh/wavell.jpg" alt=""><span><b>Archibald Wavell</b><span>Inggris · Panglima tertinggi ABDACOM</span></span></button></div>
+      <div class="row">
+        <button class="person" data-tokoh="terpoorten"><img src="assets/tokoh/ter-poorten.jpg" alt=""><span><b>Hein ter Poorten</b><span>Belanda · Panglima Angkatan Darat</span></span></button>
+        <button class="person" data-tokoh="hart"><img src="assets/tokoh/hart.jpg" alt=""><span><b>Thomas C. Hart</b><span>AS · Panglima Angkatan Laut (lalu diganti Helfrich)</span></span></button>
+        <button class="person" data-tokoh="doorman"><img src="assets/tokoh/karel-doorman.jpg" alt=""><span><b>Karel Doorman</b><span>Belanda · Pemimpin kesatuan pemukul (striking force)</span></span></button>
+      </div>
+    </div>
+    <p>Sayangnya koordinasi berjalan buruk karena tiap negara mendahulukan kepentingannya sendiri. Inggris lebih mementingkan pertahanan Singapura, sementara Amerika Serikat lebih memperhatikan Australia. Hal ini membuat kesal Panglima AL Hindia Belanda, Laksamana C.E.L. Helfrich. Pada <b>22 Februari 1942</b> Wavell dan Gubernur Jenderal Tjarda sepakat <b>membubarkan ABDACOM</b>; seluruh komando Sekutu di Jawa diserahkan kepada Belanda. Tiga hari kemudian Wavell meninggalkan Indonesia.</p>
+
+    <!-- Laut Jawa -->
+    <h3 id="lautjawa" data-title="Pertempuran Laut Jawa">Pertempuran Laut Jawa, 27 Februari 1942</h3>
+    <p>Pada 2 Februari 1942 ABDACOM membentuk <b>kesatuan pemukul</b> di bawah <button class="tk" data-tokoh="doorman">Laksamana Muda Karel Doorman</button>, berpusat di Surabaya dan Tanjung Priok. Armadanya gabungan kapal Belanda, AS, Inggris, dan Australia, tanpa satu pun kapal selam. Lawannya adalah armada <button class="tk" data-tokoh="takagi">Laksamana Takeo Takagi</button>.</p>
+  </div>
+
+  <div class="bleed">
+    <div class="map-title"><b>Peta Pertempuran Laut Jawa dan pendaratan di Jawa</b><span>Peta akan memperbesar otomatis di setiap langkah</span></div>
+    <div class="mapmod" data-map="jawa"></div>
+    <div class="maplegend"><span><i style="background:var(--red)"></i>Jepang</span><span><i style="background:var(--nl)"></i>Belanda/Sekutu</span><span><i style="background:var(--al)"></i>Kapal AS/Australia</span></div>
+  </div>
+
+  <div class="inner">
+    <h4>Mengapa Sekutu kalah?</h4>
+    <ul class="steps">
+      <li><span class="t">Kode tidak seragam</span><p>Sandi bendera dari kapal De Ruyter berbahasa Belanda harus diterjemahkan dulu ke bahasa Inggris sebelum sampai ke kapal lain, kadang tidak berurutan sehingga menimbulkan kekacauan.</p></li>
+      <li><span class="t">Tanpa latihan bersama, pasukan letih</span><p>Kapal-kapal Sekutu belum pernah berlatih bersama, dan awaknya sudah lelah setelah beberapa pertempuran sejak 4 Februari (dekat Kangean, Selat Malaka, Selat Bali).</p></li>
+      <li><span class="t">Torpedo dan pengintaian Jepang</span><p>Semua kapal Jepang dilengkapi torpedo dan dibantu pesawat pengintai, sementara tabir asap Jepang menyulitkan Doorman melihat posisi lawan.</p></li>
+      <li><span class="t">Salah paham perintah</span><p>Kapal Exeter yang rusak berbelok untuk menghindari tabrakan; kapal lain mengira itu perintah mengubah haluan sehingga formasi kacau.</p></li>
+    </ul>
+    <p>Akhirnya, menjelang tengah malam, torpedo Jepang menenggelamkan kapal <b>De Ruyter</b> dan <b>Java</b>. Karel Doorman gugur bersama kapalnya, tetapi sempat memerintahkan kapal <b>Houston</b> dan <b>Perth</b> menyingkir ke Tanjung Priok. Sekutu kehilangan <b>5 kapal penjelajah, 7 kapal perusak, dan 1 kapal tanker</b>; Jepang hanya kehilangan beberapa kapal angkut.</p>
+
+    <div class="grid-3">
+      <figure><img src="assets/img/laut-jawa-1.jpg" alt="Lukisan kapal perang tenggelam di laut" loading="lazy" data-cap="Ilustrasi Pertempuran Laut Jawa (1995)."><figcaption>Ilustrasi Pertempuran Laut Jawa.</figcaption></figure>
+      <figure><img src="assets/img/laut-jawa-2.jpg" alt="Kapal perang di laut berasap" loading="lazy" data-cap="Kapal Sekutu dalam Pertempuran Laut Jawa, Februari 1942."><figcaption>Kapal dalam Pertempuran Laut Jawa.</figcaption></figure>
+      <figure><img src="assets/img/laut-jawa-3.jpg" alt="Kapal penjelajah Jepang dengan asap di kejauhan" loading="lazy" data-cap="Kapal penjelajah Jepang dalam operasi di perairan Jawa."><figcaption>Kapal penjelajah Jepang.</figcaption></figure>
+    </div>
+    <div class="media" style="margin-top:1.6rem">
+      <video controls preload="none" playsinline poster="assets/poster/pertempuran-laut-jawa.jpg"><source src="assets/video/pertempuran-laut-jawa.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+      <div class="cap"><span class="tag">Video</span><div><b>Secrets of the Allied Defeat in the Battle of the Java Sea</b>Penjelasan (bahasa Inggris) tentang sebab kekalahan Sekutu di Laut Jawa.</div></div>
+    </div>
+
+    <div class="callout compare">
+      <h4>Bandingkan sumber</h4>
+      <p>Ada buku yang menyebut armada Takagi “2 kapal perusak berat, 2 perusak ringan, dan 4 kapal pemburu”, sementara buku lain menyebut jumlah kapal perusak Sekutu 9 atau 11. Nama laksamananya pun ditulis “Tagaki”, padahal nama sebenarnya <b>Takeo Takagi</b>. Saat menemukan perbedaan, catat sumbernya dan jangan langsung menganggap salah satunya pasti benar.</p>
+    </div>
+
+    <!-- Kalijati -->
+    <h3 id="kalijati" data-title="Pendaratan & Kalijati">Pendaratan di Jawa dan Kapitulasi Kalijati</h3>
+    <p>Malam 28 Februari menjelang <b>1 Maret 1942</b>, Tentara ke-16 Jepang pimpinan <button class="tk" data-tokoh="imamura">Letjen Hitoshi Imamura</button> mendarat serentak di tiga tempat: <b>Teluk Banten</b>, <b>Eretan</b> (Jawa Barat), dan <b>Kragan</b> dekat Tuban. Imamura sendiri sempat tercebur ke laut karena kapalnya ditenggelamkan Houston dan Perth, lalu berenang ke pantai. Pada peta di atas, lanjutkan ke langkah 5–9 untuk melihat gerak pasukan ini.</p>
+    <ul class="steps">
+      <li><span class="t">1 Maret · Subang & Kalijati</span><p>Detasemen <button class="tk" data-tokoh="shoji">Kolonel Toshinari Shoji</button> (± 5.000 orang) dari Eretan langsung menduduki Subang dan merebut lapangan terbang Kalijati, hanya ± 40 km dari Bandung.</p></li>
+      <li><span class="t">2–4 Maret · Serangan balik gagal</span><p>Tiga kali Belanda mencoba merebut kembali Kalijati dan Subang, semuanya gagal. Pada 3 Maret mereka kehilangan 11 dari 24 kendaraan lapis baja.</p></li>
+      <li><span class="t">5 Maret · Batavia “kota terbuka”</span><p>Batavia dinyatakan kota terbuka (tidak dipertahankan). Jepang masuk, lalu bergerak ke Buitenzorg (Bogor). Pemerintahan Belanda pindah ke Bandung.</p></li>
+      <li><span class="t">6–7 Maret · Ciater dan Lembang jatuh</span><p>Pertahanan Ciater ditembus; puluhan anggota KNIL yang menyerah dibunuh, hanya dua yang selamat. Sore 7 Maret Lembang, benteng terakhir sebelum Bandung, dikuasai Jepang.</p></li>
+      <li><span class="t">8 Maret · Perundingan di Kalijati</span><p>Imamura menolak penyerahan lokal dan mengancam membom Bandung. Gubernur Jenderal Tjarda dan Letjen ter Poorten datang ke Kalijati. Tjarda menolak menyerah total; Imamura lalu berunding hanya dengan ter Poorten, yang menerima <b>penyerahan tanpa syarat</b>.</p></li>
+      <li><span class="t">9 Maret · Siaran dan tanda tangan</span><p>Pukul 06.30 radio NIROM menyiarkan perintah ter Poorten untuk menghentikan perang. Pukul 13.20 ter Poorten dan Imamura menandatangani dokumen penyerahan.</p></li>
+    </ul>
+
+    <div class="grid-2">
+      <figure><img src="assets/img/perjanjian-kalijati.jpg" alt="Perundingan Kalijati antara perwira Jepang dan Belanda di sekitar meja" loading="lazy" data-cap="Perundingan Kalijati, Maret 1942. Pihak Belanda dan Jepang di sekitar meja perundingan."><figcaption>Suasana perundingan di Kalijati, Maret 1942.</figcaption></figure>
+      <figure><img src="assets/img/belanda-menyerah.jpg" alt="Para perwira Belanda dan Jepang dalam ruangan" loading="lazy" data-cap="Pihak Belanda menyerah kepada Jepang, Maret 1942."><figcaption>Belanda menyerah kepada Jepang.</figcaption></figure>
+    </div>
+
+    <blockquote><p>“Saya sangat terharu dan kasihan melihat bagaimana letnan jenderal itu mengeluarkan pulpen dari saku jas seragamnya dan dengan air mata berlinang menandatangani dokumen-dokumen itu.”</p><footer>Catatan harian Letjen Hitoshi Imamura, dikutip oleh Bijkerk</footer></blockquote>
+
+    <div class="callout fakta">
+      <h4>Mengapa Belanda begitu cepat menyerah?</h4>
+      <p>Pertama, negeri Belanda sedang diduduki Jerman sehingga tidak ada bantuan. Kedua, negara-negara Sekutu sendiri sedang terdesak dan sibuk mempertahankan wilayahnya. Ketiga, kekuatan udara dan laut Belanda sudah hancur. Keempat, para pemimpin ingin menghindari korban sipil di Bandung yang penuh pengungsi. Penyerahan tanpa syarat di Kalijati menandai berakhirnya kekuasaan Hindia Belanda.</p>
+    </div>
+
+    <div class="callout compare">
+      <h4>8 atau 9 Maret?</h4>
+      <p>Buku pelajaran umumnya menulis Belanda menyerah di Kalijati pada <b>8 Maret 1942</b>, hari perundingan dan diterimanya tuntutan Jepang. Dokumen penyerahan sendiri baru ditandatangani <b>9 Maret 1942 pukul 13.20</b>. Keduanya benar, asalkan kamu tahu peristiwa mana yang dimaksud.</p>
+    </div>
+
+    <h4>Setelah Kalijati: Sumatra</h4>
+    <figure class="float-r"><img src="assets/img/pemerintahan-sumbar.jpg" alt="Foto bersama para pejabat pemerintahan pendudukan Jepang" loading="lazy" data-cap="Pemerintahan pendudukan Sumatra Barat yang dijalankan oleh Tentara ke-25 Jepang."><figcaption>Pemerintahan pendudukan Sumatra Barat oleh Tentara ke-25.</figcaption></figure>
+    <p>Kapitulasi Kalijati tidak langsung dipatuhi di Sumatra. Mayor Jenderal Overakker masih membangun pertahanan di Kutacane, Aceh. Jepang mendarat di Aceh dan Sumatra Timur pada <b>12 Maret 1942</b>, lalu bergerak ke Medan, Bukittinggi, dan Padang. Pasukan Belanda di Kutacane akhirnya menyerah pada akhir Maret 1942.</p>
+    <div class="clear"></div>
+    <div class="grid-2">
+      <figure><img src="assets/img/belanda-menyerah-tentara.jpg" alt="Tentara Belanda mengangkat tangan menyerah kepada tentara Jepang" loading="lazy" data-cap="Tentara Belanda menyerah kepada tentara Jepang."><figcaption>Tentara Belanda menyerah kepada tentara Jepang.</figcaption></figure>
+      <figure><img src="assets/img/tawanan-belanda-1945.jpg" alt="Para tawanan Belanda yang kurus setelah dibebaskan" loading="lazy" data-cap="Tawanan Belanda yang dibebaskan pada 1945. Setelah menyerah, banyak orang Belanda ditawan Jepang selama tiga setengah tahun."><figcaption>Tawanan Belanda saat dibebaskan tahun 1945, akibat panjang dari kekalahan 1942.</figcaption></figure>
+    </div>
+    <div class="next-link"><a href="#respons">Lanjut ke sub-bab 3</a></div>
+  </div>
+</section>
+
+<!-- ================= 3. RESPONS ================= -->
+<section class="section" id="respons" data-title="3. Respons bangsa Indonesia">
+  <div class="inner">
+    <div class="chapter-head">
+      <div class="num">3</div>
+      <div class="kicker">Sub-bab ketiga</div>
+      <h2>Respons bangsa Indonesia</h2>
+    </div>
+    <p class="intro">Kedatangan Jepang disambut dengan sikap yang berbeda-beda. Rakyat banyak bersorak, sementara para tokoh pergerakan terbelah menjadi tiga sikap.</p>
+
+    <h3>Menyambut “Sang Pembebas”</h3>
+    <p>Sebagian besar rakyat menyambut Jepang dengan gembira, seolah menyambut “Sang Pembebas” dari penjajahan Belanda. Serdadu Jepang memasuki kota-kota tanpa perlawanan, truk-truk perang diiringi pasukan bersepeda. Bendera Merah Putih dikibarkan, kadang berdampingan dengan bendera Hinomaru, dan teriakan <i>“Banzai!”</i> terdengar di mana-mana. Di sisi lain, iklim <b>“Renaissance Timur”</b> menumbuhkan harapan kebangkitan dan kemerdekaan bangsa-bangsa Asia.</p>
+    <div class="grid-2">
+      <figure><img src="assets/img/sorak-pasukan-jepang.jpg" alt="Tentara Jepang bersorak di atas atap sambil mengibarkan bendera" loading="lazy" data-cap="Sorak-sorai pasukan Jepang setelah menguasai sebuah kota."><figcaption>Sorak-sorai pasukan Jepang.</figcaption></figure>
+      <figure><img src="assets/img/pendudukan-jepang.jpg" alt="Pasukan Jepang dengan bendera matahari terbit" loading="lazy" data-cap="Pasukan Jepang dengan bendera matahari terbit dalam pendudukan Indonesia."><figcaption>Pasukan Jepang di bawah bendera matahari terbit.</figcaption></figure>
+    </div>
+    <div class="media" style="margin-top:1.6rem">
+      <video controls preload="none" playsinline poster="assets/poster/kedatangan-jepang-jawa.jpg"><source src="assets/video/kedatangan-jepang-jawa.mp4" type="video/mp4">Browser kamu tidak mendukung video.</video>
+      <div class="cap"><span class="tag">Video</span><div><b>Kedatangan Tentara Jepang di Jawa, 1 Maret 1942</b>Perhatikan bagaimana penduduk menyambut pasukan Jepang. Apa yang mereka harapkan?</div></div>
+    </div>
+
+    <h3>Mengapa rakyat bersimpati?</h3>
+    <div class="tabs" data-tabs>
+      <div class="tablist" role="tablist">
+        <button role="tab" aria-selected="true">Benci Belanda</button>
+        <button role="tab" aria-selected="false">Ramalan Jayabaya</button>
+        <button role="tab" aria-selected="false">Propaganda</button>
+        <button role="tab" aria-selected="false">Barang murah</button>
+        <button role="tab" aria-selected="false">Orang Jepang di Hindia</button>
+      </div>
+      <div class="tabpanel" role="tabpanel"><p>Faktor utama: kebencian terhadap Belanda, baik karena penderitaan langsung selama penjajahan maupun karena tumbuhnya perasaan kebangsaan. Orang Belanda yang muncul di jalan justru mendapat ejekan dan caci maki.</p></div>
+      <div class="tabpanel" role="tabpanel" hidden><p>Banyak penduduk Jawa percaya ramalan Jayabaya tentang datangnya orang “berkulit kuning” yang hanya memerintah seumur jagung. Balik kartu di bawah untuk membaca isinya.</p></div>
+      <div class="tabpanel" role="tabpanel" hidden><p>Sebelum perang, Jepang gencar berpropaganda melalui siaran radio, menampilkan dirinya sebagai “saudara tua” bangsa Asia yang akan membebaskan dari penjajah Barat.</p></div>
+      <div class="tabpanel" role="tabpanel" hidden><p>Barang-barang <i>made in Japan</i> yang murah sudah membanjiri pasar Hindia Belanda dan terjangkau daya beli rakyat, sehingga Jepang dikenal dekat dengan kehidupan sehari-hari.</p></div>
+      <div class="tabpanel" role="tabpanel" hidden><p>Sejak 1898 orang Jepang di Hindia disamakan statusnya dengan orang Eropa. Pada 1940 di Surabaya saja ada 1.400 orang Jepang dengan 14 bank, toko, hotel, dan usaha lain. Mereka bergaul baik dengan penduduk, misalnya Togashi di Cianjur yang bersahabat dengan Gatot Mangkupradja. Namun sebagian dari mereka, seperti tukang potret yang bebas keliling pedalaman, ternyata adalah mata-mata.</p></div>
+    </div>
+
+    <div class="flip" id="flip" tabindex="0" role="button" aria-pressed="false" aria-label="Kartu ramalan Jayabaya, tekan untuk membalik">
+      <div class="flip-inner">
+        <div class="flip-face flip-front">
+          <b>Ramalan Jayabaya</b>
+          <p>“Jawa suatu ketika akan diperintah oleh orang-orang berkulit kuning dari Nusa Tembini. Pemerintahannya hanya seumur jagung. Sesudah itu Jawa akan diperintah oleh bangsa sendiri.”</p>
+          <span class="tapme">Ketuk kartu untuk melihat bagaimana ramalan ini ditafsirkan</span>
+        </div>
+        <div class="flip-face flip-back">
+          <b>Tafsiran dan tanggapan</b>
+          <p>Rakyat menafsirkan orang berkulit kuning sebagai tentara Jepang. Moh. Husni Thamrin membawa ramalan ini ke sidang Volksraad dan memperkenalkan istilah <b>“Jintan”</b> (Jepang Itu Nanti akan Taklukkan Antero Nederland). Sebaliknya, Mohammad Hatta menyebutnya cerita usang dan kepercayaan bodoh. Setelah berkuasa, Jepang justru cemas dengan bagian “seumur jagung”.</p>
+          <span class="tapme">Ketuk lagi untuk kembali</span>
+        </div>
+      </div>
+    </div>
+
+    <h3>Tiga sikap kaum pergerakan</h3>
+    <div class="groups">
+      <div class="group anti"><b>Antipati</b><p>Menolak Jepang karena Jepang negara <b>fasis</b> yang anti demokrasi.</p><div class="who"><button class="tk" data-tokoh="hatta">Mohammad Hatta</button>, <button class="tk" data-tokoh="tjipto">dr. Tjipto Mangunkusumo</button>, <button class="tk" data-tokoh="agussalim">Agus Salim</button>, tokoh Gerindo seperti Amir Sjarifuddin.</div></div>
+      <div class="group pro"><b>Pro</b><p>Menyambut gembira karena Jepang sesama bangsa Asia yang dipercaya akan membebaskan Indonesia dari Belanda.</p><div class="who">Parindra; Ahmad Subardjo, A.A. Maramis, Tadjuddin Noor, Chaerul Saleh; Gatot Mangkupradja di Cianjur.</div></div>
+      <div class="group net"><b>Netral</b><p>Menganggap Jepang sama saja dengan Belanda: <b>sama-sama penjajah</b>. Tidak menyambut, tidak pula membela Belanda.</p><div class="who">Kelompok yang memilih menunggu dan menjaga ketertiban.</div></div>
+    </div>
+
+    <blockquote><p>“Jika Jepang dan kawan-kawannya menang, dunia akan diperbudaknya… Pada fasisme tidak dapat dikemukakan cita-cita untuk menentukan nasib sendiri.”</p><footer><button class="tk" data-tokoh="hatta">Mohammad Hatta</button>, surat kabar <i>Pemandangan</i>, 22–23 Desember 1941, ditulis dari pengasingan di Banda Neira</footer></blockquote>
+    <p>dr. Tjipto Mangunkusumo mengajak rakyat berdiri di belakang Gubernur Jenderal melawan Jepang, tetapi tidak cuma-cuma. Kepada Belanda ia berkata, <i>“Rekeningnya akan kami tagih kemudian.”</i> Agus Salim melalui radio NIROM memperingatkan bahaya “Asia Timur Raya” buatan Jepang.</p>
+
+    <div class="sorter" id="sorter">
+      <div class="map-title" style="margin:0 0 .7rem"><b>Latihan: tebak sikapnya</b><span class="score" id="sortScore">0 / 0</span></div>
+      <div class="card" id="sortCard"></div>
+      <div class="opts">
+        <button class="anti" data-v="anti">Antipati</button>
+        <button class="pro" data-v="pro">Pro Jepang</button>
+        <button class="net" data-v="net">Netral</button>
+      </div>
+      <div class="fb" id="sortFb" aria-live="polite"></div>
+    </div>
+
+    <h3>Respons di berbagai daerah</h3>
+    <p>Respons tidak selalu berupa sorak-sorai. Di beberapa daerah, rakyat bergerak sendiri: ada yang menyambut, ada yang menjaga ketertiban, dan ada yang merebut kekuasaan dari Belanda sebelum Jepang tiba. Klik titik pada peta.</p>
+  </div>
+  <div class="bleed">
+    <div class="map-title"><b>Peta respons rakyat di berbagai daerah, 1942</b><span>Klik titik untuk membaca kisahnya</span></div>
+    <div class="mapmod" data-map="respons"></div>
+  </div>
+  <div class="inner">
+    <p>Kepercayaan berlebihan pada niat baik Jepang juga terlihat pada <b>9 Maret 1942</b>, ketika beberapa partai mengirim delegasi pimpinan Abikusno Tjokrosujoso menemui Imamura dengan daftar calon menteri. Imamura menerima mereka dengan sopan, tetapi menjawab bahwa pemerintah pendudukan <b>tidak berkepentingan dengan masalah politik</b>. Tanda awal bahwa Jepang bukanlah pembebas seperti yang dibayangkan.</p>
+    <div class="callout tanya">
+      <h4>Refleksi</h4>
+      <p>Seandainya kamu hidup pada Maret 1942, sikap mana yang akan kamu pilih: antipati, pro, atau netral? Tuliskan alasanmu dalam satu paragraf, lalu bandingkan dengan apa yang terjadi selama pendudukan Jepang (1942–1945).</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TOKOH ================= -->
+<section class="section alt" id="tokoh" data-title="Galeri tokoh">
+  <div class="inner wide" style="max-width:var(--wide)">
+    <h2>Galeri tokoh</h2>
+    <p class="intro" style="max-width:var(--col)">Kenali orang-orang di balik peristiwa. Klik kartu untuk membaca perannya.</p>
+    <div class="filter" id="tokohFilter" role="group" aria-label="Saring tokoh">
+      <button aria-pressed="true" data-f="semua">Semua</button>
+      <button aria-pressed="false" data-f="jepang">Jepang</button>
+      <button aria-pressed="false" data-f="belanda">Belanda</button>
+      <button aria-pressed="false" data-f="sekutu">Sekutu</button>
+      <button aria-pressed="false" data-f="indonesia">Indonesia</button>
+    </div>
+    <div class="tokoh-grid" id="tokohGrid"></div>
+  </div>
+</section>
+
+<!-- ================= LINIMASA ================= -->
+<section class="section" id="linimasa" data-title="Linimasa">
+  <div class="inner wide" style="max-width:var(--wide)">
+    <div class="map-title" style="align-items:end"><h2>Linimasa 1940–1942</h2>
+      <div class="tl-nav"><button id="tlPrev" aria-label="Geser ke kiri">←</button><button id="tlNext" aria-label="Geser ke kanan">→</button></div></div>
+    <p class="intro" style="max-width:var(--col)">Geser ke samping untuk menelusuri peristiwa dari jatuhnya Belanda di Eropa sampai menyerahnya pasukan terakhir di Sumatra.</p>
+    <div class="tl" id="tl"></div>
+  </div>
+</section>
+
+<!-- ================= KUIS ================= -->
+<section class="section alt" id="kuis" data-title="Uji pemahaman">
+  <div class="inner">
+    <h2>Uji pemahaman</h2>
+    <p class="intro">Dua belas soal pilihan ganda. Setiap jawaban langsung diberi pembahasan.</p>
+  </div>
+  <div class="quiz" id="quiz" aria-live="polite"></div>
+</section>
+
+<!-- ================= GLOSARIUM ================= -->
+<section class="section" id="glosarium" data-title="Glosarium">
+  <div class="inner wide" style="max-width:var(--wide)">
+    <h2>Glosarium</h2>
+    <label class="sr-only" for="glossQ">Cari istilah</label>
+    <input class="search" id="glossQ" type="search" placeholder="Cari istilah, misalnya: kapitulasi">
+    <dl class="gloss" id="gloss"></dl>
+  </div>
+</section>
+
+</main>
+
+<footer class="site">
+  <div class="inner">
+    <div>
+      <h3>Kedatangan Jepang ke Indonesia</h3>
+      <p>Media pembelajaran Sejarah Indonesia Kelas X, Bab Masa Pendudukan Jepang, Tujuan Pembelajaran 3: Proses Masuknya Jepang.</p>
+      <p><b>Sumber materi:</b></p>
+      <ul>
+        <li>Bahan ajar TP. 3 “Masa Pendudukan Jepang: Proses Masuknya Jepang”.</li>
+        <li>Indonesia dalam Arus Sejarah (IDAS), bab “Proses Masuknya Jepang”.</li>
+        <li>Sejarah Nasional Indonesia (SNI), bab “Proses Masuknya Jepang”.</li>
+      </ul>
+    </div>
+    <div>
+      <p><b>Media:</b> foto dan video arsip sejarah dari berbagai sumber, dipakai untuk keperluan pendidikan. Peta dibuat dari data Natural Earth (domain publik).</p>
+      <p>Garis batas negara pada peta adalah batas modern, digunakan sebagai patokan lokasi.</p>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="totop" aria-label="Kembali ke atas">↑</button>
+
+<dialog id="tokohModal" aria-labelledby="tmName"><button class="x" data-dclose aria-label="Tutup">×</button><div class="modal-body" id="tokohBody"></div></dialog>
+<dialog id="lightbox" class="lb"><button class="x" data-dclose aria-label="Tutup">×</button><img id="lbImg" alt=""><p id="lbCap"></p></dialog>
+
+<script src="js/maps.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
